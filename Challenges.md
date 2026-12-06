@@ -4,7 +4,7 @@
 
 - We initially struggled to formulate a research question that was simple but encompassed the entire analysis.
 
-- When rerunning the analysis, we accidentally duplicated some of the locus files, which approximately doubled the magnitude of the log-likelihood and caused confusion when interpreting our results.
+- When rerunning the analysis, we accidentally duplicated some of the locus files, which approximately doubled the magnitude of the log-likelihood and caused confusion when interpreting our results. We resolved it with rm and -nc.
 
 - We occasionally encountered issues with software availability because we forgot to activate the bioinformatics environment or were working in the wrong terminal.
 
