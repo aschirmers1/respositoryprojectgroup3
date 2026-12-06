@@ -119,7 +119,7 @@ Initial remote BLAST searches experienced substantial delays and were terminated
 
 **Data and Software Sources**
 
-- [Fordham Bioinformatics Course Repository](https://github.com/josebarbamontoya/fordham_bioinformatics)
+- [Fordham Bioinformatics Course Repository](https://github.com/josebarbamontoya/fordham_bioinformatics)- Class 18 Tutorial 
 - [NCBI Mus musculus RefSeq Assembly – GRCm39](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001635.27/)
 - [NCBI RefSeq RNA FASTA File](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/635/GCF_000001635.27_GRCm39/GCF_000001635.27_GRCm39_rna.fna.gz)
 - [NCBI BLAST+ Documentation](https://www.ncbi.nlm.nih.gov/books/NBK279690/)
