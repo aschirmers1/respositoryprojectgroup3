@@ -80,7 +80,7 @@ Concatenation assumes that the loci share a common evolutionary tree topology. H
 
 #### Sources and References
 
-- [Fordham Bioinformatics Course Repository](https://github.com/josebarbamontoya/fordham_bioinformatics)
+- [Fordham Bioinformatics Course Repository – Class 25](https://github.com/josebarbamontoya/fordham_bioinformatics)
 - [IQ-TREE Advanced Tutorial – Partitioned Analysis](https://www.iqtree.org/doc/Advanced-Tutorial)
 - [IQ-TREE Command Reference](https://www.iqtree.org/doc/Command-Reference)
 - [IQ-TREE Substitution Models](https://www.iqtree.org/doc/Substitution-Models)
