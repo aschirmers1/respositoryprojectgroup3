@@ -115,8 +115,6 @@ Initial remote BLAST searches experienced substantial delays and were terminated
 
 #### Sources and References
 
-#### Sources and References
-
 **Data and Software Sources**
 
 - [Fordham Bioinformatics Course Repository](https://github.com/josebarbamontoya/fordham_bioinformatics)- Class 18 Tutorial 
