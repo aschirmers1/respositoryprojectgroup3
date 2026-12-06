@@ -2,11 +2,11 @@
 
 BLASTn (Basic Local Alignment Search Tool) was used to identify the gene corresponding to each of the ten loci by comparing nucleotide sequences against annotated reference sequences.
 
-Initially, remote BLASTn searches were attempted against the NCBI nucleotide database. However, these searches experienced substantial delays. To address this issue, a local nucleotide database was constructed using *Mus musculus* RefSeq RNA sequences. Because each locus contained orthologous sequences, the mouse sequence from each locus was selected as the query. (As suggested by 
+Initially, remote BLASTn searches were attempted against the NCBI nucleotide database. However, these searches experienced substantial delays. As suggested by ChatGPT, a local nucleotide database was constructed using *Mus musculus* RefSeq RNA sequences. Because each locus contained orthologous sequences, the mouse sequence from each locus was selected as the query.
 
 The local database construction and BLASTn searches were adapted from the Class 18 BLAST+ tutorial.
 
-**Note:** Replace `username` with your own Erdos username wherever applicable.
+**Note:** Replace `username` with your own Erdos username wherever applicable. All commands are performed within the existing `group_3_project` directory.
 
 #### 1. Download the Mus musculus RefSeq RNA sequences from NCBI
 
@@ -31,7 +31,7 @@ Parameters:
 - `-in`: Specifies the input FASTA file.
 - `-dbtype nucl`: Creates a nucleotide database.
 - `-out`: Specifies the name of the output database.
-- `-parse_seqids`: Parses and indexes sequence identifiers.
+- `-parse_seqids`: Parses and indexes the sequence identifiers.
 
 A total of 136,223 sequences were added to the local database.
 
@@ -43,6 +43,16 @@ for i in {21..30}; do
 done
 ```
 
+The `awk` command identifies the FASTA header corresponding to *Mus musculus* and extracts the associated nucleotide sequence.
+
+#### 5. Verify that each query FASTA file contains one sequence
+
+```bash
+grep -c "^>" locus_*_mouse.fasta
+```
+
+Each of the ten query files contained one nucleotide sequence.
+
 #### 6. Perform local BLASTn searches for each locus
 
 ```bash
@@ -52,22 +62,45 @@ for i in {21..30}; do
 done
 ```
 
-#### 7. Extract the matching gene names for each locus
+Parameters:
+
+- `-query`: Specifies the input nucleotide sequence.
+- `-db`: Specifies the local nucleotide database.
+- `-task blastn`: Performs a standard nucleotide BLAST search.
+- `-max_target_seqs 5`: Limits the number of reported target sequences to five.
+- `-out`: Specifies the output filename.
+
+#### 7. Verify that all ten BLAST output files were generated
+
+```bash
+ls -lh locus_*_blastout.txt
+```
+
+#### 8. Extract and report the matching gene names for each locus
 
 ```bash
 for i in {21..30}; do
     echo "Locus ${i}"
     grep "^>" locus_${i}_blastout.txt
-done
+done | tee blast_gene_matches.txt
 ```
 
-#### 8. Extract sequence lengths, bit scores, E-values, and sequence identities
+The `grep` command extracts the matching reference sequence descriptions, while `tee` displays the results in the Terminal and saves them to a text file.
+
+#### 9. Extract and report sequence lengths, bit scores, E-values, and sequence identities
 
 ```bash
 for i in {21..30}; do
     echo "Locus ${i}"
     grep -E "Length=|Score =|Expect =|Identities =" locus_${i}_blastout.txt | head -n 10
-done
+done | tee blast_alignment_statistics.txt
+```
+
+#### 10. Examine the saved BLAST results
+
+```bash
+cat blast_gene_matches.txt
+cat blast_alignment_statistics.txt
 ```
 
 #### Results
@@ -104,6 +137,8 @@ The identified genes participate in diverse biological processes, including immu
 | 29 | XM_011243383.4 | 99 | 4,250 | 0.0 |
 | 30 | NM_001081371.2 | 99 | 16,152 | 0.0 |
 
+The high sequence identities and extremely small E-values support the identification of the ten loci.
+
 #### Alternative Tools
 
 Alternative sequence similarity search tools include MegaBLAST, FASTA, and BLAT.
@@ -112,7 +147,7 @@ Alternative sequence similarity search tools include MegaBLAST, FASTA, and BLAT.
 
 BLAST identifies sequence similarity rather than directly establishing orthology or biological function. Additionally, the local database was restricted to annotated mouse RNA sequences, limiting the identification of sequences absent from the reference transcriptome.
 
-The reported sequence identities correspond to the highest-scoring individual alignment segments rather than necessarily the entire query sequence. Several loci produced multiple high-scoring alignment segments.
+The reported sequence identities and bit scores correspond to the highest-scoring individual alignment segments rather than necessarily the entire query sequence. Several loci produced multiple high-scoring alignment segments. E-values reported as 0.0 represent extremely small values rather than exact zeros.
 
 #### Challenges
 
