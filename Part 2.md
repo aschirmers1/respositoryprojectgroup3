@@ -115,10 +115,24 @@ Initial remote BLAST searches experienced substantial delays and were terminated
 
 #### Sources and References
 
-- Class 18: BLAST+ tutorial.
+#### Sources and References
+
+**Data and Software Sources**
+
 - [Fordham Bioinformatics Course Repository](https://github.com/josebarbamontoya/fordham_bioinformatics)
 - [NCBI Mus musculus RefSeq Assembly – GRCm39](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001635.27/)
 - [NCBI RefSeq RNA FASTA File](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/635/GCF_000001635.27_GRCm39/GCF_000001635.27_GRCm39_rna.fna.gz)
 - [NCBI BLAST+ Documentation](https://www.ncbi.nlm.nih.gov/books/NBK279690/)
-- [NCBI Gene Database](https://www.ncbi.nlm.nih.gov/gene/)
-- Camacho, C., et al. (2009). BLAST+: Architecture and applications. *BMC Bioinformatics, 10*, 421. https://doi.org/10.1186/1471-2105-10-421
+
+**Biological Function Sources – NCBI Gene (Mus musculus)**
+
+- Locus 21: [Il12b – Interleukin 12B](https://www.ncbi.nlm.nih.gov/gene/16160)
+- Locus 22: [Rubcnl – Rubicon-like autophagy enhancer](https://www.ncbi.nlm.nih.gov/gene/271221)
+- Locus 23: [Rnf111 – Ring finger protein 111](https://www.ncbi.nlm.nih.gov/gene/93836)
+- Locus 24: [Sos1 – SOS Ras/Rac guanine nucleotide exchange factor 1](https://www.ncbi.nlm.nih.gov/gene/20662)
+- Locus 25: [Col4a3 – Collagen type IV alpha 3](https://www.ncbi.nlm.nih.gov/gene/12828)
+- Locus 26: [Otof – Otoferlin](https://www.ncbi.nlm.nih.gov/gene/83762)
+- Locus 27: [Akap6 – A kinase anchor protein 6](https://www.ncbi.nlm.nih.gov/gene/238161)
+- Locus 28: [Igsf10 – Immunoglobulin superfamily member 10](https://www.ncbi.nlm.nih.gov/gene/242050)
+- Locus 29: [Pcnt – Pericentrin](https://www.ncbi.nlm.nih.gov/gene/18541)
+- Locus 30: [Dmxl1 – Dmx-like 1](https://www.ncbi.nlm.nih.gov/gene/240283)
