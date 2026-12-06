@@ -2,13 +2,7 @@
 
 Multiple sequence alignment (MSA) was performed using MAFFT version 7.526 to align the orthologous nucleotide sequences within each locus. Multiple sequence alignment identifies homologous nucleotide positions across species, allowing for subsequent phylogenetic analysis. The commands were adapted from the Class 17 MAFFT tutorial.
 
-#### 1. Verify the MAFFT version
-
-```bash
-/u/erdos/students/aschirmers/mafft-linux64/mafft.bat --version
-```
-
-#### 2. Perform multiple sequence alignment for each locus
+#### 1. Perform multiple sequence alignment for each locus
 
 ```bash
 for file in raw_data/locus_{21..30}.fasta; do
@@ -18,13 +12,13 @@ done
 
 The `--auto` option allows MAFFT to automatically select an appropriate alignment strategy based on the input dataset.
 
-#### 3. Count the number of sequences in each alignment
+#### 2. Count the number of sequences in each alignment
 
 ```bash
 grep -c '^>' raw_data/*mafft.fasta
 ```
 
-#### 4. Examine the contents of the aligned FASTA files
+#### 3. Examine the contents of the aligned FASTA files
 
 ```bash
 for file in raw_data/*mafft.fasta; do
@@ -33,7 +27,7 @@ for file in raw_data/*mafft.fasta; do
 done
 ```
 
-#### 5. Calculate the alignment length (number of sites) for each locus
+#### 4. Calculate the alignment length (number of sites) for each locus
 
 ```bash
 for file in raw_data/*mafft.fasta; do
