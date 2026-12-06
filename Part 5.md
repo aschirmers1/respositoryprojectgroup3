@@ -2,6 +2,8 @@
 
 A concatenated maximum likelihood (ML) tree was inferred using IQ-TREE version 2.4.0. The ten aligned loci were combined into a partitioned dataset, allowing each locus to have its own nucleotide substitution model while estimating a shared phylogenetic tree.
 
+The commands were adapted from the Class 25 phylogenomic analysis tutorial.
+
 #### 1. Create a directory containing the aligned sequences
 
 ```bash
