@@ -62,7 +62,7 @@ The locus table from Part 3 was expanded to include the best-fit nucleotide subs
 | 30 | *Dmxl1* | NM_001081371.2 | Dmx-like 1 | V-ATPase assembly and organelle acidification | 9,168 | TPM3u+F+G4 | -37,501.938 |
 | **Total** | — | — | — | — | **54,403** | — | **-260,770.198** |
 
-All selected substitution models accounted for variation in evolutionary rates across nucleotide sites.
+
 
 Model notation:
 
@@ -73,7 +73,6 @@ Model notation:
 
 The sum of the log-likelihoods of the ten individual gene trees was -260,770.198. This value will be compared with the log-likelihood of the concatenated maximum likelihood tree in Part 5.
 
-The ten resulting `.treefile` files contain the inferred maximum likelihood gene trees in Newick format, including branch lengths and ultrafast bootstrap support values. These gene trees will be used as input for species tree inference in Part 6.
 
 #### Alternative Tools
 
@@ -85,7 +84,7 @@ Maximum likelihood gene tree inference depends on the accuracy of the sequence a
 
 #### Sources and References
 
-- [Fordham Bioinformatics Course Repository](https://github.com/josebarbamontoya/fordham_bioinformatics)
+- [Fordham Bioinformatics Course Repository]- Class 25 (https://github.com/josebarbamontoya/fordham_bioinformatics)
 - [IQ-TREE Official Documentation](https://www.iqtree.org/doc/)
 - [IQ-TREE Command Reference](https://www.iqtree.org/doc/Command-Reference)
 - [IQ-TREE Substitution Models](https://www.iqtree.org/doc/Substitution-Models)
