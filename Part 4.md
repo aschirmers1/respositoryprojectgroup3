@@ -4,6 +4,8 @@ Maximum likelihood (ML) gene trees were inferred for each of the ten aligned loc
 
 ModelFinder was used to select the best-fit nucleotide substitution model for each locus according to the Bayesian Information Criterion (BIC). Branch support was estimated using 1,000 ultrafast bootstrap replicates.
 
+The commands were adapted from the Class 25 phylogenomic analysis tutorial.
+
 #### 1. Activate the bioinformatics environment
 
 ```bash
