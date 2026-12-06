@@ -12,12 +12,12 @@ Replace `username` with your own Erdos username.
 ssh username@erdos.dsm.fordham.edu
 ```
 
-#### 2. Activate the bioinformatics environment and navigate to the project directory
+#### 2. Activate the bioinformatics environment and navigate to the tree comparison directory
 
 ```bash
 conda activate bioinformatics
 
-cd ~/group_3_project
+cd ~/group_3_project/tree_comparison
 ```
 
 #### 3. Generate unrooted copies of both species trees
