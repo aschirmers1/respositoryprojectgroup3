@@ -6,7 +6,7 @@ Multiple sequence alignment (MSA) was performed using MAFFT version 7.526 to ali
 
 ```bash
 for file in raw_data/locus_{21..30}.fasta; do
-    /u/erdos/students/aschirmers/mafft-linux64/mafft.bat --auto "$file" > "$file".mafft.fasta
+    /u/erdos/students/yourusername/mafft-linux64/mafft.bat --auto "$file" > "$file".mafft.fasta
 done
 ```
 
