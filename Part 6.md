@@ -15,15 +15,12 @@ done
 echo "END;" >> partitions.nex
 ```
 
-The NEXUS partition file specifies the location of each aligned locus, allowing IQ-TREE to combine the ten alignments without creating an additional directory.
 
 #### 2. Perform partitioned maximum likelihood analysis
 
 ```bash
 iqtree2 -p partitions.nex -m MFP -B 1000 -bnni -T 5 --prefix concatenated_partitioned
 ```
-
-The `-p` option specifies a partitioned analysis, allowing each locus to have its own substitution model while estimating a shared tree topology with proportional branch lengths. ModelFinder and ultrafast bootstrapping were performed using the same settings as in Part 4. The `--prefix` option specifies the output filename prefix.
 
 #### 3. Examine the concatenated maximum likelihood tree
 
@@ -88,7 +85,7 @@ Concatenation assumes that the loci share a common evolutionary tree topology. H
 
 #### Sources and References
 
-- [Fordham Bioinformatics Course Repository](https://github.com/josebarbamontoya/fordham_bioinformatics)
+- [Fordham Bioinformatics Course Repository]- Class 25 (https://github.com/josebarbamontoya/fordham_bioinformatics)
 - [IQ-TREE Advanced Tutorial – Partitioned Analysis](https://www.iqtree.org/doc/Advanced-Tutorial)
 - [IQ-TREE Command Reference](https://www.iqtree.org/doc/Command-Reference)
 - [IQ-TREE Substitution Models](https://www.iqtree.org/doc/Substitution-Models)
