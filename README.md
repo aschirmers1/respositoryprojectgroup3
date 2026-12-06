@@ -1,10 +1,7 @@
 # Comparative Phylogenomic Analysis of Ten Mammalian Species
 
 **Group 3:** Averi Schirmers, Michelle Kordov, and Sofia Hernandez-Suarez  
-**Course:** CISC 4020 – Bioinformatics  
-**Instructor:** Dr. Jose Barba-Montoya  
-**Institution:** Fordham University  
-**Semester:** Fall 2026
+CISC 4020 – Bioinformatics Dr. Jose Barba-Montoya Fordham University  
 
 ## Research Question
 
