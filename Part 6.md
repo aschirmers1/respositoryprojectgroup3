@@ -12,27 +12,39 @@ conda install -c bioconda -c conda-forge astral-tree gotree biopython matplotlib
 
 ### 2. Create a directory for the ASTRAL analysis
 
+```bash
 mkdir -p ~/group_3_project/astral_analysis
+```
 
 #### 3. Combine the ten individual ML gene trees into a single Newick file
 
+```bash
 cat raw_data/*mafft.fasta.treefile > ~/group_3_project/astral_analysis/10_ml_trees.nwk
+```
 
 #### 4. Change to the ASTRAL analysis directory
 
+```bash
 cd ~/group_3_project/astral_analysis
+```
 
 #### 5. Infer a species tree using ASTRAL
 
+```bash
 astral -i 10_ml_trees.nwk -o astral_tree.nwk 2> out.log
+```
 
 #### 6. Examine the ASTRAL analysis results
 
+```bash
 cat out.log
+```
 
 #### 7. Examine the inferred species tree in Newick format
 
+```bash
 cat astral_tree.nwk
+```
 
 #### Results
 
