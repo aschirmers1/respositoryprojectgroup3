@@ -2,17 +2,25 @@
 
 A concatenated maximum likelihood (ML) tree was inferred using IQ-TREE version 2.4.0. The ten aligned loci were combined into a partitioned dataset, allowing each locus to have its own nucleotide substitution model while estimating a shared phylogenetic tree.
 
-#### 1. Create a directory containing the aligned sequences
+#### 1. Create a partition file specifying the ten aligned loci
 
 ```bash
-mkdir -p aligned
-cp raw_data/*mafft.fasta aligned/
+echo "#NEXUS" > partitions.nex
+echo "BEGIN SETS;" >> partitions.nex
+
+for i in {21..30}; do
+    echo "    charset locus_${i} = raw_data/locus_${i}.fasta.mafft.fasta: *;" >> partitions.nex
+done
+
+echo "END;" >> partitions.nex
 ```
+
+The NEXUS partition file specifies the location of each aligned locus, allowing IQ-TREE to combine the ten alignments without creating an additional directory.
 
 #### 2. Perform partitioned maximum likelihood analysis
 
 ```bash
-iqtree2 -p aligned/ -m MFP -B 1000 -bnni -T 5 --prefix concatenated_partitioned
+iqtree2 -p partitions.nex -m MFP -B 1000 -bnni -T 5 --prefix concatenated_partitioned
 ```
 
 The `-p` option specifies a partitioned analysis, allowing each locus to have its own substitution model while estimating a shared tree topology with proportional branch lengths. ModelFinder and ultrafast bootstrapping were performed using the same settings as in Part 4. The `--prefix` option specifies the output filename prefix.
