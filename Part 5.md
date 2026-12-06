@@ -15,8 +15,6 @@ cp raw_data/*mafft.fasta aligned/
 iqtree2 -p aligned/ -m MFP -B 1000 -bnni -T 5 --prefix concatenated_partitioned
 ```
 
-The `-p` option specifies the directory containing the ten alignments and applies an edge-linked proportional partition model. ModelFinder (`-m MFP`) was used to select the best-fit nucleotide substitution model for each partition. Branch support was estimated using 1,000 ultrafast bootstrap replicates (`-B 1000`) with nearest-neighbor interchange optimization (`-bnni`). Five computational threads (`-T 5`) were used, and `--prefix` specified the output filename prefix.
-
 #### 3. Examine the concatenated maximum likelihood tree
 
 ```bash
