@@ -4,6 +4,8 @@ The concatenated maximum likelihood tree and ASTRAL species tree were rooted usi
 
 GoTree was used to root both trees, and Biopython and Matplotlib were used to visualize their topologies and branch support values.
 
+The commands were adapted from the Class 25 phylogenomic analysis tutorial.
+
 #### 1. Root the concatenated maximum likelihood tree
 
 ```bash
