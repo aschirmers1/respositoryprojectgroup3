@@ -1,8 +1,8 @@
 ### Part 1: Download the Data
 
-The dataset was obtained from the Group 3 project directory in the course GitHub repository. It consisted of ten FASTA files (`locus_21.fasta` through `locus_30.fasta`), each containing unaligned orthologous nucleotide sequences from ten mammalian species. Each FASTA entry consisted of a header beginning with `>` followed by the scientific name of the species and its corresponding nucleotide sequence.
+The dataset was obtained from the Group 3 project directory in the course GitHub repository. It consisted of ten FASTA files (locus_21.fasta through locus_30.fasta), each containing unaligned orthologous nucleotide sequences from ten mammalian species. Each FASTA entry contained a header beginning with `>` followed by the scientific name of the species and its corresponding nucleotide sequence.
 
-**1. Create a directory for the project.**
+#### 1. Create a directory for the project
 
 ```bash
 mkdir -p ~/group_3_project
@@ -10,7 +10,7 @@ cd ~/group_3_project
 mkdir -p raw_data
 ```
 
-**2. Download all ten loci using `wget` within a Bash for loop.**
+#### 2. Download all ten loci using wget within a Bash for loop
 
 ```bash
 for i in {21..30}; do
@@ -18,13 +18,13 @@ for i in {21..30}; do
 done
 ```
 
-**3. Verify that all ten FASTA files were downloaded.**
+#### 3. Verify that all ten FASTA files were downloaded
 
 ```bash
 ls raw_data
 ```
 
-**4. Examine the contents of each FASTA file to identify the sequence format and species represented in the dataset.**
+#### 4. Examine the contents of each FASTA file
 
 ```bash
 for file in raw_data/*.fasta; do
@@ -35,7 +35,7 @@ done
 
 #### Results
 
-Ten FASTA files containing a total of 100 nucleotide sequences were successfully downloaded. The following ten mammalian species were represented in each locus:
+Ten FASTA files containing a total of 100 nucleotide sequences were successfully downloaded.
 
 | Scientific name | Common name |
 |---|---|
