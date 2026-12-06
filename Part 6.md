@@ -6,9 +6,9 @@ The commands were adapted from the Class 25 phylogenomic analysis tutorial.
 
 ### 1. Install ASTRAL, GoTree, Biopython, and Matplotlib
 
-'''bash
+```bash
 conda install -c bioconda -c conda-forge astral-tree gotree biopython matplotlib
-'''
+```
 
 ### 2. Create a directory for the ASTRAL analysis
 
