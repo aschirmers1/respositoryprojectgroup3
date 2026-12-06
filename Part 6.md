@@ -4,43 +4,30 @@ A concatenated maximum likelihood (ML) tree was inferred using IQ-TREE version 2
 
 The commands were adapted from the Class 25 phylogenomic analysis tutorial.
 
-#### 1. Create a partition file specifying the ten aligned loci
+#### 1. Create a directory for the aligned loci
 
-```bash
-echo "#NEXUS" > partitions.nex
-echo "BEGIN SETS;" >> partitions.nex
-
-for i in {21..30}; do
-    echo "    charset locus_${i} = raw_data/locus_${i}.fasta.mafft.fasta: *;" >> partitions.nex
-done
-
-echo "END;" >> partitions.nex
-```
+mkdir -p aligned
 
 
-#### 2. Perform partitioned maximum likelihood analysis
+#### 2. Copy the ten MAFFT alignments into the aligned directory
 
-```bash
-iqtree2 -p partitions.nex -m MFP -B 1000 -bnni -T 5 --prefix concatenated_partitioned
-```
+cp raw_data/*.fasta.mafft.fasta aligned/
 
-#### 3. Examine the concatenated maximum likelihood tree
+#### 3. Perform partitioned maximum likelihood analysis
 
-```bash
+iqtree2 -p aligned/ -m MFP -B 1000 -bnni -T 5 --prefix concatenated_partitioned
+
+#### 4. Examine the concatenated maximum likelihood tree
+
 cat concatenated_partitioned.treefile
-```
 
-#### 4. Report the best-fit substitution model for each locus in the concatenated analysis
+#### 5. Report the best-fit substitution model for each locus in the concatenated analysis
 
-```bash
 cat concatenated_partitioned.best_scheme.nex
-```
 
-#### 5. Report the log-likelihood of the concatenated maximum likelihood tree
+#### 6. Report the log-likelihood of the concatenated maximum likelihood tree
 
-```bash
 grep "BEST SCORE FOUND :" concatenated_partitioned.log
-```
 
 #### Results
 
