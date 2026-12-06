@@ -4,7 +4,15 @@ The Robinson–Foulds (RF) distance was calculated using GoTree to quantify topo
 
 The commands were adapted from the Class 25 phylogenomic analysis tutorial.
 
-#### 1. Generate unrooted copies of both species trees
+#### 1. Connect to the remote Erdos server using SSH
+
+Replace `username` with your own Erdos username.
+
+```bash
+ssh username@erdos.dsm.fordham.edu
+```
+
+#### 2. Generate unrooted copies of both species trees
 
 ```bash
 gotree unroot -i concatenated_partitioned_og_root.tree -o concatenated_unrooted.tree
@@ -14,19 +22,19 @@ gotree unroot -i astral_tree_og_root.nwk -o astral_unrooted.nwk
 
 Unrooted copies were generated to compare tree topologies independently of root placement while preserving the rooted trees created in Part 7.
 
-#### 2. Calculate the Robinson–Foulds distance between the two trees
+#### 3. Calculate the Robinson–Foulds distance between the two trees
 
 ```bash
 rf=$(gotree compare trees --rf -i concatenated_unrooted.tree -c astral_unrooted.nwk)
 ```
 
-#### 3. Count the number of taxa
+#### 4. Count the number of taxa
 
 ```bash
 n=$(gotree labels -i concatenated_unrooted.tree | wc -l)
 ```
 
-#### 4. Calculate the maximum and normalized RF distances
+#### 5. Calculate the maximum and normalized RF distances
 
 ```bash
 awk -v rf=$rf -v n=$n 'BEGIN {printf "RF distance: %d\nMaximum RF: %d\nNormalized RF: %.3f\n", rf, 2*(n-3), rf/(2*(n-3))}' | tee rf_distance.txt
