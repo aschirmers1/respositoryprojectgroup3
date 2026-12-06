@@ -1,33 +1,36 @@
-### Part 5: Infer a Concatenated Maximum Likelihood Tree
+### Part 6: Infer a species tree under the multispecies coalescent.
 
-A concatenated maximum likelihood (ML) tree was inferred using IQ-TREE version 2.4.0. The ten aligned loci were combined into a partitioned dataset, allowing each locus to have its own nucleotide substitution model while estimating a shared phylogenetic tree.
+A species tree was inferred under the multispecies coalescent model using ASTRAL. The ten individual maximum likelihood (ML) gene trees previously generated using IQ-TREE were combined into a single Newick file and used as input for ASTRAL, allowing for the estimation of a species tree while accounting for potential gene tree discordance due to incomplete lineage sorting (ILS). Branch support was assessed using local posterior probabilities.
 
 The commands were adapted from the Class 25 phylogenomic analysis tutorial.
 
-#### 1. Create a directory for the aligned loci
+### 1. Install ASTRAL, GoTree, Biopython, and Matplotlib
 
-mkdir -p aligned
+conda install -c bioconda -c conda-forge astral-tree gotree biopython matplotlib
 
+### 2. Create a directory for the ASTRAL analysis
 
-#### 2. Copy the ten MAFFT alignments into the aligned directory
+mkdir -p ~/group_3_project/astral_analysis
 
-cp raw_data/*.fasta.mafft.fasta aligned/
+#### 3. Combine the ten individual ML gene trees into a single Newick file
 
-#### 3. Perform partitioned maximum likelihood analysis
+cat raw_data/*mafft.fasta.treefile > ~/group_3_project/astral_analysis/10_ml_trees.nwk
 
-iqtree2 -p aligned/ -m MFP -B 1000 -bnni -T 5 --prefix concatenated_partitioned
+#### 4. Change to the ASTRAL analysis directory
 
-#### 4. Examine the concatenated maximum likelihood tree
+cd ~/group_3_project/astral_analysis
 
-cat concatenated_partitioned.treefile
+#### 5. Infer a species tree using ASTRAL
 
-#### 5. Report the best-fit substitution model for each locus in the concatenated analysis
+astral -i 10_ml_trees.nwk -o astral_tree.nwk 2> out.log
 
-cat concatenated_partitioned.best_scheme.nex
+#### 6. Examine the ASTRAL analysis results
 
-#### 6. Report the log-likelihood of the concatenated maximum likelihood tree
+cat out.log
 
-grep "BEST SCORE FOUND :" concatenated_partitioned.log
+#### 7. Examine the inferred species tree in Newick format
+
+cat astral_tree.nwk
 
 #### Results
 
