@@ -24,14 +24,6 @@ gunzip GCF_000001635.27_GRCm39_rna.fna.gz
 /u/erdos/jbarba/public/ncbi-blast-2.17.0+/bin/makeblastdb -in GCF_000001635.27_GRCm39_rna.fna -dbtype nucl -out mouse_rna_db -parse_seqids
 ```
 
-Parameters:
-
-- `-in`: Specifies the input FASTA file.
-- `-dbtype nucl`: Creates a nucleotide database.
-- `-out`: Specifies the output database name.
-- `-parse_seqids`: Parses and indexes sequence identifiers.
-
-A total of 136,223 sequences were added to the local database.
 
 #### 4. Extract the Mus musculus sequence from each locus
 
@@ -50,13 +42,6 @@ for i in {21..30}; do
 done
 ```
 
-Parameters:
-
-- `-query`: Specifies the input nucleotide sequence.
-- `-db`: Specifies the local nucleotide database.
-- `-task blastn`: Performs a standard nucleotide BLAST search.
-- `-max_target_seqs 5`: Limits the number of reported target sequences to five.
-- `-out`: Specifies the output filename.
 
 #### 6. Report the matching gene names for each locus
 
