@@ -10,8 +10,6 @@ for file in raw_data/locus_{21..30}.fasta; do
 done
 ```
 
-The `--auto` option allows MAFFT to automatically select an appropriate alignment strategy based on the input dataset.
-
 #### 2. Count the number of sequences in each alignment
 
 ```bash
