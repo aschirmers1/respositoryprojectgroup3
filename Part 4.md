@@ -86,7 +86,7 @@ Maximum likelihood gene tree inference depends on the accuracy of the sequence a
 
 #### Sources and References
 
-- [Fordham Bioinformatics Course Repository]- Class 25 (https://github.com/josebarbamontoya/fordham_bioinformatics)
+- [Fordham Bioinformatics Course Repository – Class 25](https://github.com/josebarbamontoya/fordham_bioinformatics)
 - [IQ-TREE Official Documentation](https://www.iqtree.org/doc/)
 - [IQ-TREE Command Reference](https://www.iqtree.org/doc/Command-Reference)
 - [IQ-TREE Substitution Models](https://www.iqtree.org/doc/Substitution-Models)
