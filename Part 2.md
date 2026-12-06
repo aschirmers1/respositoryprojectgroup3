@@ -71,16 +71,18 @@ The following locus table summarizes the identified genes, their corresponding t
 
 | Locus | Gene | Top-hit accession | Gene name | Biological function |
 |---|---|---|---|---|
-| 21 | *Il12b* | NM_001303244.1 | Interleukin 12B | Regulation of immune responses |
-| 22 | *Rubcnl* | XM_011245078.4 | Rubicon-like autophagy enhancer | Regulation of autophagy |
-| 23 | *Rnf111* | XM_006511578.5 | Ring finger protein 111 | Protein ubiquitination and regulation |
-| 24 | *Sos1* | NM_009231.2 | SOS Ras/Rac guanine nucleotide exchange factor 1 | Ras-mediated intracellular signaling |
-| 25 | *Col4a3* | NM_007734.3 | Collagen type IV alpha 3 chain | Structural component of basement membranes |
-| 26 | *Otof* | XM_017321185.2 | Otoferlin | Neurotransmitter release in auditory hair cells |
-| 27 | *Akap6* | XM_030246699.2 | A-kinase anchoring protein 6 | Organization of intracellular signaling |
-| 28 | *Igsf10* | XM_036163102.1 | Immunoglobulin superfamily member 10 | Neuronal migration during development |
-| 29 | *Pcnt* | XM_011243383.4 | Pericentrin | Centrosome organization and mitotic spindle formation |
-| 30 | *Dmxl1* | NM_001081371.2 | Dmx-like 1 | V-ATPase assembly and organelle acidification |
+| 21 | [*Il12b*](https://www.ncbi.nlm.nih.gov/gene/16160) | NM_001303244.1 | Interleukin 12B | Regulation of immune responses |
+| 22 | [*Rubcnl*](https://www.ncbi.nlm.nih.gov/gene/271221) | XM_011245078.4 | RUN and cysteine rich domain containing beclin 1 interacting protein like | Regulation of autophagy |
+| 23 | [*Rnf111*](https://www.ncbi.nlm.nih.gov/gene/93836) | XM_006511578.5 | Ring finger protein 111 | Protein ubiquitination |
+| 24 | [*Sos1*](https://www.ncbi.nlm.nih.gov/gene/20662) | NM_009231.2 | SOS Ras/Rac guanine nucleotide exchange factor 1 | Ras-mediated intracellular signaling |
+| 25 | [*Col4a3*](https://www.ncbi.nlm.nih.gov/gene/12828) | NM_007734.3 | Collagen type IV alpha 3 chain | Structural component of basement membranes |
+| 26 | [*Otof*](https://www.ncbi.nlm.nih.gov/gene/83762) | XM_017321185.2 | Otoferlin | Neurotransmitter release in auditory hair cells |
+| 27 | [*Akap6*](https://www.ncbi.nlm.nih.gov/gene/238161) | XM_030246699.2 | A kinase anchor protein 6 | Organization of intracellular signaling |
+| 28 | [*Igsf10*](https://www.ncbi.nlm.nih.gov/gene/242050) | XM_036163102.1 | Immunoglobulin superfamily member 10 | Implicated in neuronal migration during development |
+| 29 | [*Pcnt*](https://www.ncbi.nlm.nih.gov/gene/18541) | XM_011243383.4 | Pericentrin | Centrosome organization and mitotic spindle formation |
+| 30 | [*Dmxl1*](https://www.ncbi.nlm.nih.gov/gene/240283) | NM_001081371.2 | Dmx-like 1 | V-ATPase assembly and organelle acidification |
+
+*Gene identities and accession numbers were obtained from BLASTn results. Biological function descriptions are supplemented by reference gene annotations, linked through each gene symbol.*
 
 #### BLAST Alignment Statistics
 
