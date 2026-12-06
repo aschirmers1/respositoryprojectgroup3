@@ -72,10 +72,6 @@ plt.savefig("tree_comparison.png", dpi=300)
 EOF
 ```
 
-Biopython was used to read the rooted Newick files, while Matplotlib was used to generate a side-by-side comparison of the two phylogenetic trees. The concatenated ML tree was displayed with branch lengths representing substitutions per site, whereas the ASTRAL tree was displayed as a cladogram with uniform branch lengths.
-
-The visualization script was developed with assistance from ChatGPT.
-
 #### 5. Exit Erdos
 
 ```bash
