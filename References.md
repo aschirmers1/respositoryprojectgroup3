@@ -38,6 +38,21 @@
 - Cock et al. (2009). [Biopython: Freely available Python tools for computational molecular biology and bioinformatics](https://doi.org/10.1093/bioinformatics/btp163).
 - Hunter (2007). [Matplotlib: A 2D graphics environment](https://doi.org/10.1109/MCSE.2007.55).
 
+### Biological Function References
+
+NCBI Gene annotations for the ten identified *Mus musculus* genes:
+
+- Locus 21: [Il12b](https://www.ncbi.nlm.nih.gov/gene/16160)
+- Locus 22: [Rubcnl](https://www.ncbi.nlm.nih.gov/gene/271221)
+- Locus 23: [Rnf111](https://www.ncbi.nlm.nih.gov/gene/93836)
+- Locus 24: [Sos1](https://www.ncbi.nlm.nih.gov/gene/20662)
+- Locus 25: [Col4a3](https://www.ncbi.nlm.nih.gov/gene/12828)
+- Locus 26: [Otof](https://www.ncbi.nlm.nih.gov/gene/83762)
+- Locus 27: [Akap6](https://www.ncbi.nlm.nih.gov/gene/238161)
+- Locus 28: [Igsf10](https://www.ncbi.nlm.nih.gov/gene/242050)
+- Locus 29: [Pcnt](https://www.ncbi.nlm.nih.gov/gene/18541)
+- Locus 30: [Dmxl1](https://www.ncbi.nlm.nih.gov/gene/240283)
+
 ## Artificial Intelligence Disclosure
 
 ChatGPT (OpenAI) was used to assist with troubleshooting Bash commands, developing an alternative approach for local BLAST searches, and organizing/understanding flow of typical the GitHub repository documentation.
