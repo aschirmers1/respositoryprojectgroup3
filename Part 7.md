@@ -6,26 +6,46 @@ GoTree was used to root both trees, and Biopython and Matplotlib were used to vi
 
 The commands were adapted from the Class 25 phylogenomic analysis tutorial.
 
-#### 1. Root the concatenated maximum likelihood tree
+#### 1. Create a directory for the species tree comparison
+
+```bash
+mkdir -p ~/group_3_project/tree_comparison
+```
+
+#### 2. Copy the concatenated ML and ASTRAL species trees into the comparison directory
+
+```bash
+cp ~/group_3_project/concatenated_partitioned.treefile ~/group_3_project/tree_comparison/
+
+cp ~/group_3_project/astral_analysis/astral_tree.nwk ~/group_3_project/tree_comparison/
+```
+
+#### 3. Change to the tree comparison directory
+
+```bash
+cd ~/group_3_project/tree_comparison
+```
+
+#### 4. Root the concatenated maximum likelihood tree
 
 ```bash
 gotree reroot outgroup -i concatenated_partitioned.treefile Ornithorhynchus_anatinus > concatenated_partitioned_og_root.tree
 ```
 
-#### 2. Root the ASTRAL species tree using the same outgroup
+#### 5. Root the ASTRAL species tree using the same outgroup
 
 ```bash
 gotree reroot outgroup -i astral_tree.nwk Ornithorhynchus_anatinus > astral_tree_og_root.nwk
 ```
 
-#### 3. Examine the rooted trees
+#### 6. Examine the rooted trees
 
 ```bash
 cat concatenated_partitioned_og_root.tree
 cat astral_tree_og_root.nwk
 ```
 
-#### 4. Visualize both phylogenetic trees with branch support values
+#### 7. Visualize both phylogenetic trees with branch support values
 
 ```bash
 python - << 'EOF'
@@ -73,29 +93,24 @@ plt.savefig("tree_comparison.pdf")
 plt.savefig("tree_comparison.png", dpi=300)
 EOF
 ```
-
-#### 5. Exit Erdos
+#### 9. Exit Erdos
 
 ```bash
 exit
 ```
-
-#### 6. Transfer the figures from Erdos to the local computer
-
-The following commands should be executed from the local Terminal. Replace `username` with your own Erdos username.
+#### 10. Transfer the figures from Erdos to the local computer
 
 ```bash
-scp username@erdos.dsm.fordham.edu:~/group_3_project/tree_comparison.pdf ~/Downloads/
-scp username@erdos.dsm.fordham.edu:~/group_3_project/tree_comparison.png ~/Downloads/
-```
+scp username@erdos.dsm.fordham.edu:~/group_3_project/tree_comparison/tree_comparison.pdf ~/Downloads/
 
-#### 7. Open the phylogenetic tree comparison
+scp username@erdos.dsm.fordham.edu:~/group_3_project/tree_comparison/tree_comparison.png ~/Downloads/
+```
+#### 11. Open the phylogenetic tree comparison
 
 ```bash
 open ~/Downloads/tree_comparison.png
 ```
-
-Alternatively, open the PDF version:
+#### 12. Alternate PDF version
 
 ```bash
 open ~/Downloads/tree_comparison.pdf
