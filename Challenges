@@ -1,4 +1,0 @@
-
-## One of our main challenges was with the BLAST programming because we ran it twice on two different terminals, one using BLAST and the other using megaBLAST, but the command was not performed even after a few hours of waiting. Initially we tried it with a for loop but then resolved it by using notes from Class 18 to create a local database and then it worked ##
-## We were unsure on how to formulate a research question ##
-## Accientally doubled locus values when re running which resulted in the log likelihood doubling which caused some confusion ##
