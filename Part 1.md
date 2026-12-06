@@ -35,3 +35,6 @@ done
 
 #### Results
 Ten FASTA files (`locus_21.fasta` through `locus_30.fasta`) were successfully downloaded from the course GitHub repository. Each file contained unaligned orthologous nucleotide sequences from ten mammalian species. The files followed the standard FASTA format, with each sequence preceded by a header beginning with `>` and containing the scientific name of the species.
+
+#### Sources and References
+[Fordham Bioinformatics Course Repository – Group 3 Dataset](https://github.com/josebarbamontoya/fordham_bioinformatics/tree/main/project_repository/group_3)
