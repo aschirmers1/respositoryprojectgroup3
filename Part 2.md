@@ -31,8 +31,6 @@ Parameters:
 - `-out`: Specifies the output database name.
 - `-parse_seqids`: Parses and indexes sequence identifiers.
 
-A total of 136,223 sequences were added to the local database.
-
 #### 4. Extract the Mus musculus sequence from each locus
 
 ```bash
