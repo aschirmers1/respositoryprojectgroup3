@@ -34,20 +34,4 @@ done
 ```
 
 #### Results
-
-Ten FASTA files containing a total of 100 nucleotide sequences were successfully downloaded.
-
-| Scientific name | Common name |
-|---|---|
-| *Canis familiaris* | Domestic dog |
-| *Tursiops truncatus* | Bottlenose dolphin |
-| *Myotis brandtii* | Brandt's bat |
-| *Mus musculus* | House mouse |
-| *Tupaia belangeri* | Northern treeshrew |
-| *Pongo abelii* | Sumatran orangutan |
-| *Dasypus novemcinctus* | Nine-banded armadillo |
-| *Loxodonta africana* | African bush elephant |
-| *Monodelphis domestica* | Gray short-tailed opossum |
-| *Ornithorhynchus anatinus* | Platypus |
-
-The dataset represents three major mammalian lineages: placental mammals, marsupials, and monotremes. The platypus was selected as the outgroup for subsequent phylogenetic analyses.
+Ten FASTA files (`locus_21.fasta` through `locus_30.fasta`) were successfully downloaded from the course GitHub repository. Each file contained unaligned orthologous nucleotide sequences from ten mammalian species. The files followed the standard FASTA format, with each sequence preceded by a header beginning with `>` and containing the scientific name of the species.
