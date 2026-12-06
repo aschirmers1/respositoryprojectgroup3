@@ -135,7 +135,7 @@ Ultrafast bootstrap percentages and local posterior probabilities represent diff
 
 #### Sources and References
 
-- [Fordham Bioinformatics Course Repository]- Class 25 (https://github.com/josebarbamontoya/fordham_bioinformatics)
+- [Fordham Bioinformatics Course Repository – Class 25](https://github.com/josebarbamontoya/fordham_bioinformatics)
 - [GoTree Documentation](https://github.com/evolbioinfo/gotree)
 - [Biopython Phylogenetics Tutorial](https://biopython.org/docs/latest/Tutorial/chapter_phylo.html)
 - [Matplotlib Documentation](https://matplotlib.org/stable/)
