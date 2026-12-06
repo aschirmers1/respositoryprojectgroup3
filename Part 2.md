@@ -31,6 +31,8 @@ Parameters:
 - `-out`: Specifies the output database name.
 - `-parse_seqids`: Parses and indexes sequence identifiers.
 
+A total of 136,223 sequences were added to the local database.
+
 #### 4. Extract the Mus musculus sequence from each locus
 
 ```bash
@@ -62,8 +64,10 @@ Parameters:
 for i in {21..30}; do
     echo "Locus ${i}"
     grep "^>" locus_${i}_blastout.txt
-done | tee blast_gene_matches.txt
+done
 ```
+
+This command displays the five matching reference sequence descriptions reported by BLAST for each locus.
 
 #### 7. Report sequence lengths, bit scores, E-values, and sequence identities
 
@@ -71,40 +75,44 @@ done | tee blast_gene_matches.txt
 for i in {21..30}; do
     echo "Locus ${i}"
     grep -E "Length=|Score =|Expect =|Identities =" locus_${i}_blastout.txt | head -n 10
-done | tee blast_alignment_statistics.txt
+done
 ```
 
 #### Results
 
 All ten loci were successfully matched to annotated mouse genes. The highest-scoring individual alignment segments had nucleotide sequence identities ranging from 95% to 100%, with E-values reported as 0.0.
 
-| Locus | Gene | Gene name | Biological function |
-|---|---|---|---|
-| 21 | *Il12b* | Interleukin 12B | Regulation of immune responses |
-| 22 | *Rubcnl* | Rubicon-like autophagy enhancer | Regulation of autophagy |
-| 23 | *Rnf111* | Ring finger protein 111 | Protein ubiquitination and regulation |
-| 24 | *Sos1* | SOS Ras/Rac guanine nucleotide exchange factor 1 | Ras-mediated intracellular signaling |
-| 25 | *Col4a3* | Collagen type IV alpha 3 chain | Structural component of basement membranes |
-| 26 | *Otof* | Otoferlin | Neurotransmitter release in auditory hair cells |
-| 27 | *Akap6* | A-kinase anchoring protein 6 | Organization of intracellular signaling |
-| 28 | *Igsf10* | Immunoglobulin superfamily member 10 | Neuronal migration during development |
-| 29 | *Pcnt* | Pericentrin | Centrosome organization and mitotic spindle formation |
-| 30 | *Dmxl1* | Dmx-like 1 | V-ATPase assembly and organelle acidification |
+The following locus table summarizes the identified genes, their corresponding top-hit NCBI accession numbers, and their biological functions.
+
+| Locus | Gene | Top-hit accession | Gene name | Biological function |
+|---|---|---|---|---|
+| 21 | *Il12b* | NM_001303244.1 | Interleukin 12B | Regulation of immune responses |
+| 22 | *Rubcnl* | XM_011245078.4 | Rubicon-like autophagy enhancer | Regulation of autophagy |
+| 23 | *Rnf111* | XM_006511578.5 | Ring finger protein 111 | Protein ubiquitination and regulation |
+| 24 | *Sos1* | NM_009231.2 | SOS Ras/Rac guanine nucleotide exchange factor 1 | Ras-mediated intracellular signaling |
+| 25 | *Col4a3* | NM_007734.3 | Collagen type IV alpha 3 chain | Structural component of basement membranes |
+| 26 | *Otof* | XM_017321185.2 | Otoferlin | Neurotransmitter release in auditory hair cells |
+| 27 | *Akap6* | XM_030246699.2 | A-kinase anchoring protein 6 | Organization of intracellular signaling |
+| 28 | *Igsf10* | XM_036163102.1 | Immunoglobulin superfamily member 10 | Neuronal migration during development |
+| 29 | *Pcnt* | XM_011243383.4 | Pericentrin | Centrosome organization and mitotic spindle formation |
+| 30 | *Dmxl1* | NM_001081371.2 | Dmx-like 1 | V-ATPase assembly and organelle acidification |
 
 #### BLAST Alignment Statistics
 
-| Locus | Top-hit accession | Sequence identity (%) | Bit score | E-value |
-|---|---|---:|---:|---:|
-| 21 | NM_001303244.1 | 95 | 1,603 | 0.0 |
-| 22 | XM_011245078.4 | 98 | 3,346 | 0.0 |
-| 23 | XM_006511578.5 | 100 | 5,351 | 0.0 |
-| 24 | NM_009231.2 | 100 | 7,137 | 0.0 |
-| 25 | NM_007734.3 | 99 | 8,989 | 0.0 |
-| 26 | XM_017321185.2 | 99 | 10,789 | 0.0 |
-| 27 | XM_030246699.2 | 99 | 10,357 | 0.0 |
-| 28 | XM_036163102.1 | 100 | 6,368 | 0.0 |
-| 29 | XM_011243383.4 | 99 | 4,250 | 0.0 |
-| 30 | NM_001081371.2 | 99 | 16,152 | 0.0 |
+| Locus | Sequence identity (%) | Bit score | E-value |
+|---|---:|---:|---:|
+| 21 | 95 | 1,603 | 0.0 |
+| 22 | 98 | 3,346 | 0.0 |
+| 23 | 100 | 5,351 | 0.0 |
+| 24 | 100 | 7,137 | 0.0 |
+| 25 | 99 | 8,989 | 0.0 |
+| 26 | 99 | 10,789 | 0.0 |
+| 27 | 99 | 10,357 | 0.0 |
+| 28 | 100 | 6,368 | 0.0 |
+| 29 | 99 | 4,250 | 0.0 |
+| 30 | 99 | 16,152 | 0.0 |
+
+The high sequence identities, high bit scores, and extremely small E-values support the identification of all ten loci.
 
 #### Alternative Tools
 
