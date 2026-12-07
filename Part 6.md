@@ -50,8 +50,6 @@ cat astral_tree.nwk
 
 A species tree was successfully inferred under the multispecies coalescent model using ASTRAL version 5.7.8. All ten individual maximum likelihood gene trees were included in the analysis, each containing the same ten mammalian species, with no missing taxa.
 
-The inferred species tree agreed with 85.52% of the quartet relationships represented across the ten individual gene trees, indicating substantial phylogenetic concordance alongside some gene tree discordance.
-
 Branch support was assessed using local posterior probabilities. The resulting species tree was saved in Newick format as astral_tree.nwk and will be rooted and visualized alongside the concatenated maximum likelihood tree in Part 7.
 
 #### Alternative Tools
