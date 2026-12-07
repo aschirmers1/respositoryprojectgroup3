@@ -53,7 +53,7 @@ Although both methods recovered consistent evolutionary relationships, differenc
 | Part 6 | Infer the ASTRAL species tree |
 | Part 7 | Root and visualize the species trees |
 | Part 8 | Compare species tree topologies |
-| Challanges | |
+| Challenges | |
 | Conclusion |  |
 | References |  |
 
