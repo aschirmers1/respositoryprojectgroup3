@@ -38,14 +38,7 @@ gotree reroot outgroup -i concatenated_partitioned.treefile Ornithorhynchus_anat
 gotree reroot outgroup -i astral_tree.nwk Ornithorhynchus_anatinus > astral_tree_og_root.nwk
 ```
 
-#### 6. Examine the rooted trees
-
-```bash
-cat concatenated_partitioned_og_root.tree
-cat astral_tree_og_root.nwk
-```
-
-#### 7. Visualize both phylogenetic trees with branch support values
+#### 6. Visualize both phylogenetic trees with branch support values
 
 ```bash
 python - << 'EOF'
