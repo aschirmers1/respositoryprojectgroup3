@@ -122,6 +122,9 @@ Initial remote BLAST searches experienced substantial delays and were terminated
 - [NCBI RefSeq RNA FASTA File](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/635/GCF_000001635.27_GRCm39/GCF_000001635.27_GRCm39_rna.fna.gz)
 - [NCBI BLAST+ Documentation](https://www.ncbi.nlm.nih.gov/books/NBK279690/)
 
+**AI Tools Used**
+- [ChatGPT]
+
 **Biological Function Sources – NCBI Gene (Mus musculus)**
 
 - Locus 21: [Il12b – Interleukin 12B](https://www.ncbi.nlm.nih.gov/gene/16160)
