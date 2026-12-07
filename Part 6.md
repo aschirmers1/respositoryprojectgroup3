@@ -48,52 +48,29 @@ cat astral_tree.nwk
 
 #### Results
 
-A concatenated maximum likelihood tree was successfully inferred from the ten aligned loci, comprising a total of 54,403 nucleotide sites from ten mammalian species.
+A species tree was successfully inferred under the multispecies coalescent model using ASTRAL version 5.7.8. All ten individual maximum likelihood gene trees were included in the analysis, each containing the same ten mammalian species, with no missing taxa.
 
-The best-fit substitution models selected during the individual gene tree analyses and the partitioned concatenated analysis are compared below.
+The inferred species tree agreed with 85.52% of the quartet relationships represented across the ten individual gene trees, indicating substantial phylogenetic concordance alongside some gene tree discordance.
 
-| Locus | Gene | Individual gene tree model | Concatenated best-fit model |
-|---|---|---|---|
-| 21 | *Il12b* | TPM3+G4 | TPM3+G4 |
-| 22 | *Rubcnl* | TPM3+G4 | TPM3+G4 |
-| 23 | *Rnf111* | TPM2+G4 | HKY+F+G4 |
-| 24 | *Sos1* | K3Pu+F+G4 | K3Pu+F+G4 |
-| 25 | *Col4a3* | GTR+F+G4 | TIM2+F+I+R2 |
-| 26 | *Otof* | TIM3+F+R3 | TIM3+F+R3 |
-| 27 | *Akap6* | TIM+F+G4 | GTR+F+G4 |
-| 28 | *Igsf10* | GTR+F+I+G4 | GTR+F+I+G4 |
-| 29 | *Pcnt* | GTR+F+I+G4 | GTR+F+I+G4 |
-| 30 | *Dmxl1* | TPM3u+F+G4 | TPM3u+F+G4 |
-
-Seven of the ten loci retained the same best-fit substitution model in both analyses. Different substitution models were selected for loci 23, 25, and 27.
-
-#### Comparison of Log-Likelihoods
-
-| Analysis | Log-likelihood |
-|---|---:|
-| Sum of individual ML gene tree log-likelihoods | -260,770.198 |
-| Concatenated partitioned ML tree | -261,401.709 |
-| Difference (individual − concatenated) | 631.511 |
-
-The sum of the individual gene tree log-likelihoods was higher than the log-likelihood of the concatenated maximum likelihood tree by 631.511. This difference is expected because individual gene tree analyses allow each locus to have its own tree topology and branch lengths, whereas the concatenated analysis estimates a shared topology with proportional branch lengths across loci.
-
-However, a higher log-likelihood does not necessarily indicate a more accurate representation of the species' evolutionary relationships.
-
-The resulting concatenated maximum likelihood tree was saved in Newick format as `concatenated_partitioned.treefile` and will be compared with the multispecies coalescent tree inferred in Part 6.
+Branch support was assessed using local posterior probabilities. The resulting species tree was saved in Newick format as astral_tree.nwk and will be rooted and visualized alongside the concatenated maximum likelihood tree in Part 7.
 
 #### Alternative Tools
 
-Alternative programs for partitioned maximum likelihood phylogenetic inference include RAxML-NG and GARLI.
+Alternative programs for species tree inference from individual gene trees include MP-EST and ASTRID.
 
 #### Limitations
 
-Concatenation assumes that the loci share a common evolutionary tree topology. However, individual gene trees may have different evolutionary histories due to processes such as incomplete lineage sorting. Although partitioning accounts for differences in substitution patterns and evolutionary rates among loci, it does not explicitly account for gene tree discordance.
+ASTRAL species tree inference depends on the accuracy of the individual input gene trees. Gene tree estimation errors resulting from limited phylogenetic signal, alignment inaccuracies, or unsuitable substitution models may influence the inferred species tree.
+
+Additionally, the analysis was restricted to ten loci. ASTRAL specifically warned that local posterior probabilities should be interpreted cautiously because the effective number of genes contributing information to each internal branch was only ten.
+
+Although ASTRAL accounts for potential gene tree discordance due to incomplete lineage sorting (ILS), the observed discordance cannot be attributed exclusively to this biological process.
 
 #### Sources and References
 
 - [Fordham Bioinformatics Course Repository – Class 25](https://github.com/josebarbamontoya/fordham_bioinformatics)
-- [IQ-TREE Advanced Tutorial – Partitioned Analysis](https://www.iqtree.org/doc/Advanced-Tutorial)
-- [IQ-TREE Command Reference](https://www.iqtree.org/doc/Command-Reference)
-- [IQ-TREE Substitution Models](https://www.iqtree.org/doc/Substitution-Models)
-- [IQ-TREE 2 – Minh et al. (2020)](https://doi.org/10.1093/molbev/msaa015)
-- [ModelFinder – Kalyaanamoorthy et al. (2017)](https://doi.org/10.1038/nmeth.4285)
+- [ASTRAL Official Repository](https://github.com/smirarab/ASTRAL)
+- [ASTRAL Official Tutorial](https://github.com/smirarab/ASTRAL/blob/master/astral-tutorial.md)
+- [ASTRAL – Mirarab et al. (2014)](https://doi.org/10.1093/bioinformatics/btu462)
+- [ASTRAL-III – Zhang et al. (2018)](https://doi.org/10.1186/s12859-018-2129-y)
+- [Local Posterior Probabilities – Sayyari and Mirarab (2016)](https://doi.org/10.1093/molbev/msw079)
