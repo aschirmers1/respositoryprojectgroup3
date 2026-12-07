@@ -46,7 +46,7 @@ grep "BEST SCORE FOUND :" raw_data/*mafft.fasta.log | awk '{sum += $NF} END {pri
 
 #### Results
 
-Maximum likelihood gene trees were successfully inferred for all ten loci. ModelFinder selected eight distinct nucleotide substitution models across the ten loci, reflecting differences in nucleotide substitution patterns and evolutionary rates.
+Maximum likelihood gene trees were successfully inferred for all ten loci. ModelFinder selected eight distinct nucleotide substitution model specifications across the ten loci, suggesting differences in nucleotide substitution patterns, nucleotide frequencies, and rate variation among sites.
 
 The locus table from Part 3 was expanded to include the best-fit nucleotide substitution model and maximum likelihood log-likelihood for each gene tree.
 
@@ -68,6 +68,11 @@ The locus table from Part 3 was expanded to include the best-fit nucleotide subs
 
 Model notation:
 
+- `TPM`: Three-parameter substitution model.
+- `K3P`: Kimura three-parameter substitution model.
+- `TIM`: Transitional substitution model.
+- `GTR`: General Time Reversible substitution model.
+- `u`: Indicates a model variant allowing unequal nucleotide frequencies for the TPM and K3P    models used here.
 - `+F`: Empirical nucleotide frequencies.
 - `+G4`: Gamma-distributed rate variation across four categories.
 - `+I`: A proportion of invariant sites.
@@ -82,7 +87,7 @@ Alternative programs for maximum likelihood phylogenetic inference include RAxML
 
 #### Limitations
 
-Maximum likelihood gene tree inference depends on the accuracy of the sequence alignments and the suitability of the selected substitution models. Individual gene trees may differ from the species tree because of biological processes such as incomplete lineage sorting or gene tree estimation error.
+Maximum likelihood gene tree inference depends on the accuracy of the sequence alignments and the suitability of the selected substitution models. Individual gene trees may differ from the species tree because of biological processes such as incomplete lineage sorting or methodological factors like gene tree estimation error.
 
 #### Sources and References
 
