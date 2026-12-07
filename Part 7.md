@@ -32,6 +32,12 @@ cd ~/group_3_project/tree_comparison
 gotree reroot outgroup -i concatenated_partitioned.treefile Ornithorhynchus_anatinus > concatenated_partitioned_og_root.tree
 ```
 
+**Used ChatGPT to get accurate code for rooting the ML Tree since the class code didn’t include it**
+- `gotree reroot outgroup`: Roots a phylogenetic tree using a specified outgroup.
+- `-i`: Specifies the input tree file in Newick format.
+- `Ornithorhynchus_anatinus`: Specifies the species used as the outgroup.
+- `>`: Redirects the rooted tree into a new output file.
+
 #### 5. Root the ASTRAL species tree using the same outgroup
 
 ```bash
