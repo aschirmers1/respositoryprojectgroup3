@@ -44,7 +44,7 @@ cat concatenated_partitioned.iqtree
 
 A concatenated maximum likelihood tree was successfully inferred from the ten aligned loci, comprising a total of 54,403 nucleotide sites from ten mammalian species.
 
-The best-fit substitution models selected during the individual gene tree analyses and the partitioned concatenated analysis are compared below. Seven of the ten loci retained the same best-fit substitution model in both analyses, whereas different substitution models were selected for loci 23, 25, and 27. These differences may reflect the different constraints imposed by independent gene tree inference and partitioned concatenation, which may influence substitution model selection.
+The best-fit substitution models selected during the individual gene tree analyses and the partitioned concatenated analysis are compared below.
 
 | Locus | Gene | Individual gene tree model | Concatenated partition model |
 |---|---|---|---|
@@ -59,7 +59,7 @@ The best-fit substitution models selected during the individual gene tree analys
 | 29 | *Pcnt* | GTR+F+I+G4 | GTR+F+I+G4 |
 | 30 | *Dmxl1* | TPM3u+F+G4 | TPM3u+F+G4 |
 
-Seven of the ten loci retained the same best-fit substitution model in both analyses. Different substitution models were selected for loci 23, 25, and 27.
+Seven of the ten loci retained the same best-fit substitution model in both analyses. Different substitution models were selected for loci 23, 25, and 27. These differences may reflect the different constraints imposed by independent gene tree inference and partitioned concatenation, which may influence substitution model selection.
 
 #### Comparison of Log-Likelihoods
 
