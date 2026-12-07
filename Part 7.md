@@ -92,24 +92,24 @@ plt.savefig("tree_comparison.pdf")
 plt.savefig("tree_comparison.png", dpi=300)
 EOF
 ```
-#### 9. Exit Erdos
+#### 7. Exit Erdos
 
 ```bash
 exit
 ```
-#### 10. Transfer the figures from Erdos to the local computer
+#### 8. Transfer the figures from Erdos to the local computer
 
 ```bash
 scp username@erdos.dsm.fordham.edu:~/group_3_project/tree_comparison/tree_comparison.pdf ~/Downloads/
 
 scp username@erdos.dsm.fordham.edu:~/group_3_project/tree_comparison/tree_comparison.png ~/Downloads/
 ```
-#### 11. Open the phylogenetic tree comparison
+#### 9. Open the phylogenetic tree comparison
 
 ```bash
 open ~/Downloads/tree_comparison.png
 ```
-#### 12. Alternate PDF version
+#### 10. Alternate PDF version
 
 ```bash
 open ~/Downloads/tree_comparison.pdf
