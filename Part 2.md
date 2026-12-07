@@ -123,7 +123,7 @@ Initial remote BLAST searches experienced substantial delays and were terminated
 - [NCBI BLAST+ Documentation](https://www.ncbi.nlm.nih.gov/books/NBK279690/)
 
 **AI Tools Used**
-- [ChatGPT]
+- ChatGPT
 
 **Biological Function Sources – NCBI Gene (Mus musculus)**
 
