@@ -2,7 +2,7 @@
 
 BLASTn (Basic Local Alignment Search Tool) was used to identify the gene corresponding to each of the ten loci by comparing nucleotide sequences against annotated reference sequences.
 
-Initially, remote BLASTn searches were attempted against the NCBI nucleotide database. However, these searches experienced substantial delays. A local nucleotide database containing Mus musculus RefSeq RNA sequences was constructed to reduce the search space and improve computational efficiency. This approach also eliminated dependence on NCBI's remote servers, avoiding potential delays associated with server traffic and request queues. Because each locus contained orthologous sequences, the mouse sequence from each locus was selected as the query.
+Initially, remote BLASTn searches were attempted against the NCBI nucleotide database. However, these searches experienced substantial delays. As suggested by ChatGPT, a local nucleotide database containing Mus musculus RefSeq RNA sequences was constructed to reduce the search space and improve computational efficiency. This approach also eliminated dependence on NCBI's remote servers, avoiding potential delays associated with server traffic and request queues. Because each locus contained orthologous sequences, the mouse sequence from each locus was selected as the query.
 
 The local database construction and BLASTn searches were adapted from the Class 18 BLAST+ tutorial.
 
