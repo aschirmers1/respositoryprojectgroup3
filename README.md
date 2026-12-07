@@ -54,7 +54,6 @@ Although both methods recovered consistent evolutionary relationships, differenc
 | Part 7 | Root and visualize the species trees |
 | Part 8 | Compare species tree topologies |
 | Challenges | |
-| Conclusion |  |
 | References |  |
 
 All analyses were conducted on Fordham University's Erdos remote server. Detailed commands, results, interpretations, and limitations are provided in the corresponding sections.
